@@ -10,5 +10,5 @@ class Impresora extends Model
     use HasFactory;
 
     protected $table = 'impresoras';
-    protected $fillable = ['nombre','ip','estacion','activa'];
+    protected $fillable = ['nombre', 'ip', 'estacion', 'activa'];
 }

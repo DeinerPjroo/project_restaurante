@@ -27,7 +27,9 @@ class MapaMesas extends Component
 
     public function loadMesas()
     {
-        $this->mesas = Mesa::with(['pedidos' => function($q){ $q->where('estado', 'abierto')->with(['rondas.items.producto']); }])->get()->toArray();
+        $this->mesas = Mesa::with(['pedidos' => function ($q) {
+            $q->where('estado', 'abierto')->with(['rondas.items.producto']);
+        }])->get()->toArray();
     }
 
     public function abrirMesa($mesaId)

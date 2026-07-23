@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('mesa_id')->constrained('mesas');
             $table->foreignId('mesero_id')->constrained('users');
-            $table->enum('estado', ['abierto','cerrado'])->default('abierto');
+            $table->enum('estado', ['abierto', 'cerrado'])->default('abierto');
             $table->timestamp('creado_en')->useCurrent();
             $table->timestamp('cerrado_en')->nullable();
             $table->timestamps();
@@ -33,7 +33,7 @@ return new class extends Migration
             $table->integer('cantidad')->default(1);
             $table->text('notas')->nullable();
             $table->decimal('precio_unitario', 10, 2);
-            $table->enum('estado', ['pendiente','preparacion','listo','entregado'])->default('pendiente');
+            $table->enum('estado', ['pendiente', 'preparacion', 'listo', 'entregado'])->default('pendiente');
             $table->timestamps();
         });
 

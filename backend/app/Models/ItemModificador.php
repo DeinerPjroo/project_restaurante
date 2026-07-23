@@ -10,7 +10,7 @@ class ItemModificador extends Model
     use HasFactory;
 
     protected $table = 'item_modificadores';
-    protected $fillable = ['pedido_item_id','modificador_id'];
+    protected $fillable = ['pedido_item_id', 'modificador_id'];
 
     public function pedidoItem()
     {

@@ -1,5 +1,4 @@
-Printer service (simulado)
-===========================
+# Printer service (simulado)
 
 Este servicio Node.js se conecta a un servidor compatible con el protocolo Pusher (por ejemplo Reverb o laravel-websockets) y escucha eventos en el canal `estacion.{estacion}`. Al recibir `PedidoEnviado` imprime en consola la comanda (modo simulación).
 

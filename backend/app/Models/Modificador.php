@@ -10,7 +10,7 @@ class Modificador extends Model
     use HasFactory;
 
     protected $table = 'modificadores';
-    protected $fillable = ['producto_id','nombre','precio_extra'];
+    protected $fillable = ['producto_id', 'nombre', 'precio_extra'];
 
     public function producto()
     {

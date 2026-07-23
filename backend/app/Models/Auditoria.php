@@ -10,7 +10,7 @@ class Auditoria extends Model
     use HasFactory;
 
     protected $table = 'auditoria';
-    protected $fillable = ['usuario_id','accion','entidad_afectada','entidad_id','detalle','creado_en'];
+    protected $fillable = ['usuario_id', 'accion', 'entidad_afectada', 'entidad_id', 'detalle', 'creado_en'];
 
     public function usuario()
     {

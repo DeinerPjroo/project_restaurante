@@ -10,7 +10,7 @@ class Pedido extends Model
     use HasFactory;
 
     protected $table = 'pedidos';
-    protected $fillable = ['mesa_id','mesero_id','estado','creado_en','cerrado_en'];
+    protected $fillable = ['mesa_id', 'mesero_id', 'estado', 'creado_en', 'cerrado_en'];
     public $timestamps = true;
 
     public function mesa()

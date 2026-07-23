@@ -17,7 +17,7 @@ return new class extends Migration
             $table->boolean('disponible')->default(true);
             $table->string('imagen_url')->nullable();
             $table->integer('tiempo_preparacion')->nullable();
-            $table->enum('estacion_impresion', ['cocina','barra','postres'])->nullable();
+            $table->enum('estacion_impresion', ['cocina', 'barra', 'postres'])->nullable();
             $table->timestamps();
         });
     }

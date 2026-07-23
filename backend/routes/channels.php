@@ -22,9 +22,9 @@ Broadcast::channel('estacion.{estacion}', function ($user, $estacion) {
 });
 
 Broadcast::channel('mesas', function ($user) {
-    return in_array($user->role, ['cajero','admin']);
+    return in_array($user->role, ['cajero', 'admin']);
 });
 
 Broadcast::channel('pedidos', function ($user) {
-    return in_array($user->role, ['mesero','cajero','admin']);
+    return in_array($user->role, ['mesero', 'cajero', 'admin']);
 });

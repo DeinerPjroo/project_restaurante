@@ -10,7 +10,7 @@ class PedidoRonda extends Model
     use HasFactory;
 
     protected $table = 'pedido_rondas';
-    protected $fillable = ['pedido_id','numero_ronda','creado_en'];
+    protected $fillable = ['pedido_id', 'numero_ronda', 'creado_en'];
 
     public function pedido()
     {

@@ -16,4 +16,3 @@ Route::get('/admin/mesas', function () {
 
 Route::get('/admin/cocina', [\App\Http\Controllers\Admin\CocinaController::class, 'index'])->name('admin.cocina');
 Route::get('/admin/caja', [\App\Http\Controllers\Admin\CajaController::class, 'index'])->name('admin.caja');
-

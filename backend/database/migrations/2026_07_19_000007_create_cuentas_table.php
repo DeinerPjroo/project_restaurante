@@ -16,7 +16,7 @@ return new class extends Migration
             $table->decimal('propina', 10, 2)->default(0);
             $table->decimal('descuento', 10, 2)->default(0);
             $table->text('motivo_descuento')->nullable();
-            $table->enum('metodo_pago', ['efectivo','tarjeta','transferencia','mixto'])->nullable();
+            $table->enum('metodo_pago', ['efectivo', 'tarjeta', 'transferencia', 'mixto'])->nullable();
             $table->timestamp('cerrada_en')->nullable();
             $table->timestamps();
         });

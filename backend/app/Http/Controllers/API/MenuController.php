@@ -10,7 +10,9 @@ class MenuController extends Controller
 {
     public function categorias()
     {
-        $cats = MenuCategoria::with(['productos' => function($q){ $q->where('disponible', true); }])->orderBy('orden')->get();
+        $cats = MenuCategoria::with(['productos' => function ($q) {
+            $q->where('disponible', true);
+        }])->orderBy('orden')->get();
         return response()->json($cats);
     }
 

@@ -10,7 +10,7 @@ class MenuProducto extends Model
     use HasFactory;
 
     protected $table = 'menu_productos';
-    protected $fillable = ['nombre','descripcion','precio','categoria_id','disponible','imagen_url','tiempo_preparacion','estacion_impresion'];
+    protected $fillable = ['nombre', 'descripcion', 'precio', 'categoria_id', 'disponible', 'imagen_url', 'tiempo_preparacion', 'estacion_impresion'];
 
     public function categoria()
     {

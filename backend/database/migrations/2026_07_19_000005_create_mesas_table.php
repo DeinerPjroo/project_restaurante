@@ -13,7 +13,7 @@ return new class extends Migration
             $table->string('numero')->unique();
             $table->string('zona')->nullable();
             $table->integer('capacidad')->default(4);
-            $table->enum('estado', ['libre','ocupada','pedido_enviado','cuenta_solicitada'])->default('libre');
+            $table->enum('estado', ['libre', 'ocupada', 'pedido_enviado', 'cuenta_solicitada'])->default('libre');
             $table->timestamps();
         });
     }

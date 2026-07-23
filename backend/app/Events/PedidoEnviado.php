@@ -34,7 +34,7 @@ class PedidoEnviado implements ShouldBroadcast
 
     public function broadcastOn()
     {
-        return new Channel('estacion.'.$this->estacion);
+        return new Channel('estacion.' . $this->estacion);
     }
 
     public function broadcastWith()

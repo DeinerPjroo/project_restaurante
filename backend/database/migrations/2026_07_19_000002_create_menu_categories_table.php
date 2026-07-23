@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
             $table->string('nombre');
             $table->integer('orden')->default(0);
-            $table->enum('estacion_impresion', ['cocina','barra','postres'])->default('cocina');
+            $table->enum('estacion_impresion', ['cocina', 'barra', 'postres'])->default('cocina');
             $table->timestamps();
         });
     }

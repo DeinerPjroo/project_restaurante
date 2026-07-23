@@ -1,5 +1,6 @@
 <!doctype html>
 <html>
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -7,6 +8,7 @@
     @livewireStyles
     <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
 </head>
+
 <body class="bg-gray-100">
     <div class="min-h-screen flex">
         <aside class="w-64 bg-white border-r hidden md:block">
@@ -16,10 +18,14 @@
             </div>
             <nav class="p-4">
                 <ul class="space-y-2 text-sm">
-                    <li><a href="{{ route('admin.dashboard') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Dashboard</a></li>
-                    <li><a href="{{ route('admin.mesas') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Mapa de mesas</a></li>
-                    <li><a href="{{ route('admin.cocina') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Pantalla de cocina</a></li>
-                    <li><a href="{{ route('admin.caja') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Caja / Cierres</a></li>
+                    <li><a href="{{ route('admin.dashboard') }}"
+                            class="block px-3 py-2 rounded hover:bg-gray-100">Dashboard</a></li>
+                    <li><a href="{{ route('admin.mesas') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Mapa de
+                            mesas</a></li>
+                    <li><a href="{{ route('admin.cocina') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Pantalla
+                            de cocina</a></li>
+                    <li><a href="{{ route('admin.caja') }}" class="block px-3 py-2 rounded hover:bg-gray-100">Caja /
+                            Cierres</a></li>
                 </ul>
             </nav>
         </aside>
@@ -58,4 +64,5 @@
         });
     </script>
 </body>
+
 </html>

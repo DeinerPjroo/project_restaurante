@@ -10,7 +10,7 @@ class Cuenta extends Model
     use HasFactory;
 
     protected $table = 'cuentas';
-    protected $fillable = ['pedido_id','cajero_id','subtotal','propina','descuento','motivo_descuento','metodo_pago','cerrada_en'];
+    protected $fillable = ['pedido_id', 'cajero_id', 'subtotal', 'propina', 'descuento', 'motivo_descuento', 'metodo_pago', 'cerrada_en'];
 
     public function pedido()
     {
